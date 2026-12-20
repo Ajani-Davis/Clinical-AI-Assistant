@@ -71,7 +71,7 @@ def slot_utc_key(local_date, local_time, timezone_offset):
 def send_appointment_confirmation(record):
     api_key = os.environ.get("BREVO_API_KEY")
     sender_email = os.environ.get("BREVO_FROM_EMAIL")
-    sender_name = os.environ.get("BREVO_FROM_NAME", "Hippocrates Appointments")
+    sender_name = os.environ.get("BREVO_FROM_NAME", "Health Bridge Appointments")
     if not api_key or not sender_email:
         app.logger.warning("Brevo is not configured; appointment confirmation email was not sent")
         return False
@@ -87,7 +87,7 @@ def send_appointment_confirmation(record):
     payload = json.dumps({
         "sender": {"name": sender_name, "email": sender_email},
         "to": [{"email": record["email"], "name": record["name"]}],
-        "subject": "Your Hippocrates appointment confirmation",
+        "subject": "Your Health Bridge appointment confirmation",
         "textContent": body,
     }).encode("utf-8")
     api_request = Request(
