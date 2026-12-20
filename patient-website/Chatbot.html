@@ -200,8 +200,8 @@
 <body>
   <main class="chat-shell">
     <header class="chat-header">
-      <img class="chat-avatar" src="/static/hippocrates-avatar.svg" alt="Illustrated profile of Hippocrates, the doctor assistant" />
-      <span>Hippocrates👨🏽‍⚕️🩺</span>
+      <img class="chat-avatar" src="/static/hippocrates-avatar.svg" alt="Illustrated profile of Health Bridge, the doctor assistant" />
+      <span>Health Bridge 👨🏽‍⚕️🩺</span>
     </header>
     <aside class="demo-notice">Fictional-data demo only. Do not enter real personal or health information. Chat messages are not saved unless you explicitly choose to share a summary when requesting an appointment.</aside>
     <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
@@ -388,7 +388,7 @@
       summaryControls.hidden = !shareSummary.checked;
       if (!shareSummary.checked) {
         summaryPreview.value = '';
-        summaryStatus.textContent = 'The summary is patient-reported context, not a diagnosis.';
+        summaryStatus.textContent = 'The summary is patient reported context, not a diagnosis.';
       }
     });
     generateSummaryButton.addEventListener('click', async () => {
@@ -398,7 +398,7 @@
       }
       const transcript = buildShareableTranscript();
       if (!transcript) {
-        summaryStatus.textContent = 'Chat with Hippocrates first, then generate a summary.';
+        summaryStatus.textContent = 'Chat with Health Bridge first, then generate a summary.';
         return;
       }
 
@@ -480,7 +480,7 @@
       }
     });
     chatForm.addEventListener('submit', sendMessage);
-    addMessage('Hello, my name is Hippocrates! I can assist with general health questions and appointment information. I cannot diagnose conditions or replace advice from a healthcare professional.', 'bot');
+    addMessage('Hello, my name is Health Bridge! I can assist with general health questions and appointment information. I cannot diagnose conditions or replace advice from a healthcare professional.', 'bot');
   </script>
 </body>
 </html>

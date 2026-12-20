@@ -27,7 +27,7 @@ FIRST_SLOT_HOUR = 9
 LAST_SLOT_HOUR = 16
 
 SYSTEM_PROMPT = (
-    "You are Hippocrates, a helpful assistant for hospitals, health centers, "
+    "You are Health Bridge, a helpful assistant for hospitals, health centers, "
     "and clinics. Give general information only. Do not diagnose or claim to "
     "schedule appointments. Encourage urgent cases to contact local emergency "
     "services or a healthcare professional immediately. Remind users this is a "
@@ -186,7 +186,7 @@ def summarize_chat():
                 {
                     "role": "system",
                     "content": (
-                        "Summarize the provided fictional patient-chat transcript for a clinician to review. "
+                        "Summarize the provided patient-chat transcript for a clinician to review. "
                         "Use only details the patient explicitly stated. Clearly distinguish patient-reported "
                         "information from assistant responses. Do not infer facts, make or suggest a diagnosis, "
                         "recommend treatment, or present the summary as clinically verified. Keep the summary "
